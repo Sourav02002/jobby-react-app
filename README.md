@@ -32,7 +32,5 @@ browse, search, and filter job listings with authentication.
 - CSS
 
 ## Live Demo
-[View Live](<your-vercel-or-ccbp-url-here>)
+https://souravjobbyapp.ccbp.tech
 
-## GitHub
-[View Code](https://github.com/Sourav02002/your-repo-name)
