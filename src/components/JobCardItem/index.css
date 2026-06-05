@@ -1,0 +1,140 @@
+.job-card {
+  background-color: #2c364c;
+  padding: 10px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+.company-logo-and-role-rating-container {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+.company-logo {
+  width: 60px;
+  height: 65px;
+}
+.role-and-ratings-container {
+  padding-top: 0;
+  padding-left: 12px;
+}
+.role {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.rating-container {
+  display: flex;
+  align-items: center;
+  height: 30px;
+}
+.star-img {
+  color: #fbbf24;
+  font-size: 24px;
+  margin-right: 10px;
+}
+.rating-text {
+  color: #ffffff;
+  font-size: 20px;
+}
+.location-emptype-and-salary-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  page-break-inside: 0;
+  margin-bottom: 0px;
+  padding: 10px;
+  padding-bottom: 0px;
+}
+.location-icon {
+  font-size: 24px;
+  margin-right: 6px;
+}
+.location-container {
+  display: flex;
+  align-items: center;
+  margin-right: 12px;
+}
+.location-and-emptype-container {
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+}
+.package {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 17px;
+}
+
+.job-description-container {
+  color: #ffffff;
+  font-family: 'Roboto';
+  padding: 10px;
+  padding-top: 0;
+  margin-top: 0;
+}
+.job-description-heading {
+  font-size: 22px;
+  font-weight: 500;
+}
+.job-description {
+  line-height: 26px;
+}
+.hr-line {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+@media (min-width: 768px) {
+  .job-card {
+    padding: 60px;
+  }
+  .job-role {
+    padding: 40px;
+  }
+  .company-logo {
+    width: 120px;
+    height: 120px;
+    margin-right: 20px;
+  }
+  .role {
+    font-size: 43px;
+  }
+  .star-img {
+    font-size: 40px;
+  }
+  .rating-text {
+    font-size: 30px;
+  }
+  .rating-container {
+    margin-top: 17px;
+  }
+  .location-icon {
+    font-size: 30px;
+  }
+  .location-text {
+    font-size: 20px;
+  }
+  .location-container {
+    margin-right: 20px;
+  }
+  .package {
+    font-size: 20px;
+  }
+  .job-description-heading {
+    font-size: 24px;
+  }
+  .job-description {
+    font-size: 16px;
+  }
+  .job-description-container {
+    margin-top: 30px;
+  }
+  .location-emptype-and-salary-container {
+    margin-bottom: 30px;
+  }
+  .job-card {
+    margin-bottom: 30px;
+  }
+}

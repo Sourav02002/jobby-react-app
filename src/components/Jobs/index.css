@@ -1,0 +1,140 @@
+.jobs-main-container {
+  padding: 20px;
+  background-color: #121212;
+}
+.profile-checkbox-and-radio-items-container {
+}
+.jobs-input-container-sm {
+  border: 1px solid #7e858e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  height: 40px;
+  margin-bottom: 20px;
+}
+.jobs-input-container-lg {
+  display: none;
+}
+.search-bar-el {
+  width: 100%;
+  border: none;
+  padding: 14px;
+  height: 100%;
+  background-color: transparent;
+  color: #ffffff;
+  font-family: 'Roboto';
+}
+.search-btn {
+  background-color: #7e858e;
+  color: #ffffff;
+  border: none;
+  font-size: 20px;
+  width: 50px;
+  height: 100%;
+  cursor: pointer;
+}
+.checkbox-heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+hr {
+  border: 1px solid #7e858e;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.checkbox-main-container {
+}
+.checkboxes-container {
+  list-style-type: none;
+  padding-left: 0;
+}
+.emp-types-ul-list-container {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 30px;
+}
+.emp-type-li-container {
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+.checkbox-el {
+  width: 17px;
+  height: 17px;
+  margin-right: 12px;
+}
+.emp-type-label {
+  color: #ffffff;
+  font-family: 'Roboto';
+}
+
+@media (min-width: 768px) {
+  .jobs-main-container {
+    display: flex;
+  }
+  .profile-checkbox-and-radio-items-container {
+    width: 40%;
+  }
+  .jobs-input-container-sm {
+    display: none;
+  }
+  .jobs-main-container {
+    display: flex;
+    padding-top: 50px;
+  }
+  .profile-checkbox-and-radio-items-container {
+    margin-right: 40px;
+  }
+  .jobs-input-container-lg {
+    display: flex;
+    justify-content: center;
+    height: 40px;
+    width: 50%;
+    border: 1px solid #7e858e;
+    border-radius: 6px;
+  }
+}
+.jobs-container {
+  width: 100%;
+}
+.job-cards-container {
+  list-style-type: none;
+  padding-left: 0;
+}
+.failure-view-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+.failure-heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 40px;
+  font-weight: 500;
+  text-align: center;
+}
+.failure-description {
+  color: #ffffff;
+  font-family: 'Roboto';
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.failure-view-img {
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .failure-view-img {
+    width: 50%;
+  }
+}
+
+

@@ -1,0 +1,62 @@
+.login-form-main-container {
+  /* background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+  background-size: cover; */
+  background-color: #000000;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.form-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  background-color: #2c364c;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-right: 24px;
+  padding-left: 24px;
+  border-radius: 10px;
+}
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo {
+  width: 110px;
+}
+.input-container {
+  margin-top: 24px;
+}
+.label-el {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 12px;
+}
+.input-el {
+  margin-top: 4px;
+  width: 100%;
+  background-color: transparent;
+  border: 1px solid #64748b;
+  padding: 12px;
+  border-radius: 4px;
+  color: #ffffff;
+}
+.login-btn {
+  background-color: #6366f1;
+  font-family: 'Roboto';
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+  border: none;
+  padding: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+.error-msg {
+  color: red;
+  font-family: "Roboto";
+}
